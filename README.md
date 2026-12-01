@@ -15,7 +15,9 @@ We propose SDSC-Net, a U-Net-style encoder–decoder network for point cloud cla
 
 # 📊 Experimental Results
 Quantitative Results of Different Methods :
-<img width="869" height="343" alt="image" src="https://github.com/user-attachments/assets/9e51bbaa-66ce-47eb-b162-3f4ac20eb938" />
+<img width="874" height="408" alt="image" src="https://github.com/user-attachments/assets/6f47e728-8d58-45c7-91f1-932a8e3a4abd" />
+
 Visualization Results of Different Methods :
-<img width="884" height="478" alt="image" src="https://github.com/user-attachments/assets/56b4c933-27ff-4353-a3a3-1903d4234d35" />
+<img width="904" height="537" alt="image" src="https://github.com/user-attachments/assets/7d121ffe-f203-4aa4-942c-46ec4733efd0" />
+
 Coming in future updates
